@@ -1,0 +1,16 @@
+name: TownyChatDiscord
+version: ${version}
+main: com.cretezy.townychatdiscord.TownyChatDiscordPlugin
+api-version: '26.2'
+authors: [CraftThatBlock]
+description: Creates and synchronizes private Discord resources for Towny towns.
+depend: [Towny, TownyChat, DiscordSRV]
+commands:
+  townychatdiscord:
+    description: Manage TownyChatDiscord.
+    usage: /townychatdiscord reconcile
+    permission: townychatdiscord.admin
+permissions:
+  townychatdiscord.admin:
+    description: Reconcile Towny Discord resources.
+    default: op

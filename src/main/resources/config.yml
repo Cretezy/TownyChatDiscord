@@ -1,0 +1,34 @@
+# The Discord guild (server) where town resources are managed. This is the long numeric ID,
+# not its name. Enable Developer Mode in Discord, then right-click the server -> Copy Server ID.
+guild-id: ""
+
+# The category receiving town text channels. Leave blank to create channels at guild root.
+category-id: ""
+
+role-prefix: "Town: "
+channel-prefix: "town-"
+
+# Existing Towny towns are provisioned on the first reconciliation. Changes are detected by
+# reconciliation, which makes this safe across Towny versions and administrative edits.
+sync-interval-seconds: 60
+reconcile-on-startup: true
+
+# Bidirectional bridge for TownyChat's town channel. The channel name is normally "town"
+# (the /tc channel in TownyChat's channels.yml). Minecraft -> Discord uses DiscordSRV's own
+# webhook utility, so it follows the same webhook/name/avatar behaviour as normal DiscordSRV chat.
+town-chat-bridge:
+  enabled: true
+  townychat-channel-name: "town"
+  include-towny-spies: true
+  # Uses legacy & colour codes and %name%, %message%, and %town% placeholders. Set this to the
+  # same value as DiscordSRV's DiscordToMinecraftChatMessageFormat if you want an exact match.
+  discord-to-minecraft-format: "&7[&bDiscord &7| &b%name%&7] &f%message%"
+
+# A deleted Towny town has its channel renamed and made read-only; its role is removed.
+# Set archive-days to 0 to retain archived channels indefinitely.
+archive-deleted-towns: true
+archive-days: 7
+archive-prefix: "archived-"
+
+# The bot must have Manage Roles and Manage Channels. Its Discord role must also sit above every
+# town role it manages. Town role/channel IDs are stored in towns.yml.
