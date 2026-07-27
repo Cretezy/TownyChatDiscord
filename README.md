@@ -26,7 +26,7 @@ The plugin targets the Spigot API and works on Spigot/Paper-compatible servers. 
 
 ## Installation
 
-Download the plugin from the project's Modrinth or Spigot page, then:
+Download the plugin from [GitHub Releases](https://github.com/Cretezy/TownyChatDiscord/releases), [Modrinth](https://modrinth.com/plugin/townychatdiscord), or [Spigot](https://www.spigotmc.org/resources/townychatdiscord.137413/), then:
 
 1. Copy the plugin JAR to the server's `plugins/` folder.
 2. Start the server once, then edit `plugins/TownyChatDiscord/config.yml`.
